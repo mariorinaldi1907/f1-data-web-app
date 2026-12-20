@@ -74,4 +74,4 @@ The CSVs in `data/` come from the [Ergast Motor Racing Database](https://ergast.
 
 ## Background
 
-Built for the Databases and Advanced Data Techniques module of my BSc Computer Science (University of London). After submission it was reworked to fix the data import (the original `LOAD DATA` script mapped the results columns wrongly), make every query valid on a default MySQL 8 install, and show results as readable tables.
+Built for the Databases and Advanced Data Techniques module of my BSc Computer Science. After submission it was reworked to fix the data import (the original `LOAD DATA` script mapped the results columns wrongly), make every query valid on a default MySQL 8 install, and show results as readable tables.
