@@ -1,0 +1,17 @@
+{
+  "name": "f1-pit-stop-analysis",
+  "version": "1.0.0",
+  "description": "Express + MySQL web app that analyses how pit stops affect Formula 1 race results (Ergast dataset).",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "load-data": "node scripts/load-data.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.1"
+  }
+}
